@@ -1,0 +1,17 @@
+/db/
+/incremental_db/
+/output_files/
+/flash/
+work/
+/simulation/
+/transcript
+*.log
+*.wlf
+*.qws
+*.bak
+*.jic
+*.sof
+/sim/*.hex
+/sim/*.csv
+/adc.png
+/demod.png
